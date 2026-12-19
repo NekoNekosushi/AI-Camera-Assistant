@@ -1,0 +1,10 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>AI Camera Assistant</title>
+<style>
+*{box-sizing:border-box}body{background:#101719;color:#f3faf8;font:15px system-ui;margin:0 auto;padding:22px;max-width:900px}header,section{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:14px 0}header{justify-content:space-between}strong{font-size:20px}main{background:#070b0d;border-radius:18px;min-height:220px;display:grid;place-items:center;overflow:hidden}canvas,video{max-width:100%;max-height:55vh;display:block}canvas{touch-action:none;cursor:crosshair}[hidden]{display:none!important}button,select{background:#253336;border:0;color:inherit;padding:11px 15px;border-radius:11px;font:inherit;cursor:pointer;max-width:100%}select{max-width:240px}button:hover{filter:brightness(1.25)}button:disabled{opacity:.45;cursor:default}.ok{background:#91ecd1;color:#102620;font-weight:bold}p{color:#a6cbc3;line-height:1.6}small{color:#9daeb1}#start{margin:20px}
+</style>
+<header><strong>AI Camera Assistant · 0.1.1</strong><select id="devices" aria-label="选择摄像头"><option value="">默认摄像头</option></select></header>
+<main><button id="start" class="ok">开启摄像头</button><video autoplay muted playsinline hidden></video><canvas hidden></canvas></main>
+<section id="live" hidden><button class="ok" id="snap">拍照</button><button id="stop">关闭摄像头</button></section>
+<section id="edit" hidden><button id="again">重拍</button><button id="rotate">旋转 90°</button><button id="reset">还原</button><button id="copy">复制图片</button><button class="ok" id="attach">附加到 ChatGPT</button></section>
+<p role="status"></p><small>拍照后自动关闭摄像头。点击附加或手动粘贴后，ChatGPT 可能立即上传图片。消息由你发送。</small>
+<script src="camera.js"></script></html>
